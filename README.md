@@ -24,7 +24,7 @@ Master's graduate in Data Science and Intelligent Systems, with a background in 
 
 I build end-to-end machine learning pipelines, time-series forecasting models, and LLM-powered applications to solve real-world business problems.
 
-📍 Morocco | Open to international opportunities and relocation to Dubai, UAE.
+📍 Morocco | Open to international opportunities .
 
 ## Featured Projects
 
